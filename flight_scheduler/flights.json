@@ -1,0 +1,18 @@
+[
+  {
+    "flight_no": "CA1234",
+    "origin": "PEK",
+    "destination": "SFO",
+    "scheduled_time": "2004-10-29T10:00:00",
+    "gate": null,
+    "status": "On Time"
+  },
+  {
+    "flight_no": "13",
+    "origin": "QW",
+    "destination": "WQ",
+    "scheduled_time": "2004-10-29T10:20:00",
+    "gate": null,
+    "status": "On Time"
+  }
+]
